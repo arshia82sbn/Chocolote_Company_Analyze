@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Chocolate Data Analysis Project
 
 A three-step data analysis pipeline using Python (NumPy, Pandas) to analyze chocolate ratings, estimate pricing, and identify top-performing companies.
@@ -55,6 +54,3 @@ The raw dataset (`data/chocolate.csv`) contains **1,795 chocolate entries** with
 ## Usage
 
 Run the notebooks in order from Step 1 to Step 3, or load individual steps if the intermediate CSV files are already generated.
-=======
-# Chocolote_Company_Analyze
->>>>>>> f7033f59780bad6b90b03e5df85910d27df5208f
